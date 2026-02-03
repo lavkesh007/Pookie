@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Welcome 💖</title>
+
+<style>
+body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4, #a1c4fd);
+    font-family: 'Poppins', sans-serif;
+}
+
+.box {
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 0 30px rgba(255,0,150,0.4);
+    animation: zoom 1s ease;
+}
+
+@keyframes zoom {
+    from { transform: scale(0.6); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+h1 {
+    color: #ff2f92;
+    margin-bottom: 20px;
+    font-family: 'Pacifico', cursive;
+}
+
+button {
+    padding: 15px 35px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    background: linear-gradient(45deg, #ff5fa2, #ff8dc7);
+    color: white;
+    box-shadow: 0 0 20px rgba(255,0,150,0.6);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <h1>Hello Pookie 🫶🏻</h1>
+    <p>Tap to enter something special ✨</p>
+    <br>
+    <button onclick="go()">Enter 💖</button>
+</div>
+
+<script>
+function go() {
+    window.location.href = "pookie.html";
+}
+</script>
+
+</body>
+</html>
